@@ -6,7 +6,7 @@ A decentralized application (dApp) for issuing, storing, and verifying tamper-pr
 - Target 4.3 — Equal access to higher education
 - Target 4.4 — Relevant skills for employment
 
-
+(METAMASK NOT INCLUDED YET)
 
 ## Key Features
 
